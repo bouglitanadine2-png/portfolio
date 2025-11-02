@@ -1,0 +1,114 @@
+
+/* ---- Style global ---- */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  background-color: #f8f9fa;
+}
+
+/* ---- Header ---- */
+header {
+  background: linear-gradient(135deg, #007bff, #00b4d8);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  border-bottom: 5px solid #0096c7;
+}
+
+header h1 {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+header .subtitle {
+  font-size: 1.1em;
+  font-weight: 400;
+}
+
+/* ---- Section Compétences ---- */
+#competences {
+  background-color: #ffffff;
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+#competences h2 {
+  text-align: center;
+  color: #007bff;
+  margin-bottom: 20px;
+}
+
+#competences ul {
+  list-style: none;
+  padding: 0;
+}
+
+#competences li {
+  background: #f1f1f1;
+  margin: 10px 0;
+  padding: 12px;
+  border-left: 4px solid #007bff;
+  border-radius: 6px;
+}
+
+/* ---- Footer / Formulaire ---- */
+footer {
+  background-color: #e9ecef;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+footer h3 {
+  color: #007bff;
+  margin-bottom: 20px;
+}
+
+footer form {
+  background: #fff;
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+footer label {
+  flex: 0 0 120px;
+  font-weight: 600;
+  font-size: 0.9em;
+  color: #333;
+  text-align: left;
+}
+
+footer input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+footer button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+footer button:hover {
+  background-color: #0056b3;
+}
